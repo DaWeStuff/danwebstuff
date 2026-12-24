@@ -1,4 +1,4 @@
-Hey there, I’m Dan I go by DanWebStuff.
+Hey there, I’m Dan I go by DaWeStuff.
 
 <!---
 DanWebStuff/DanWebStuff is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
